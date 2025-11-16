@@ -1,4 +1,4 @@
-FROM node:20
+FROM node:20-alpine
 
 ENV CI=true
 
@@ -13,7 +13,7 @@ ENV APP_KEYS=i4itWm5SMUwhVcyWhHN/tQ==,M1vQhdLN+y26QZopUOa5CQ==,LcfkMghYMYeO7kuH+
 ENV TRANSFER_TOKEN_SALT=8tdRW073tAxqXjNfEng/Xw==
 ENV JWT_SECRET=+P4HWmY/Z8KBxCZ02XjXhA==
 ENV DATABASE_CLIENT=postgres
-ENV DATABASE_HOST=postgres.library
+ENV DATABASE_HOST=postgres-service.default.svc.cluster.local
 ENV DATABASE_PORT=5432
 ENV DATABASE_NAME=strapi
 ENV DATABASE_USERNAME=admin
