@@ -1,0 +1,61 @@
+{
+  "kind": "collectionType",
+  "collectionName": "books",
+  "info": {
+    "singularName": "book",
+    "pluralName": "books",
+    "displayName": "Book"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "author": {
+      "type": "string",
+      "required": true
+    },
+    "release": {
+      "type": "date"
+    },
+    "count": {
+      "type": "integer"
+    },
+    "description": {
+      "type": "text"
+    },
+    "photos": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "rents": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::rent.rent",
+      "inversedBy": "books"
+    },
+    "count_page": {
+      "type": "integer",
+      "default": 0
+    },
+    "name": {
+      "type": "string"
+    },
+    "cense": {
+      "type": "string",
+      "default": "0"
+    },
+    "ISBN": {
+      "type": "string"
+    },
+    "libraries": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::library.library",
+      "inversedBy": "books"
+    }
+  }
+}

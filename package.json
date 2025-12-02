@@ -1,6 +1,6 @@
 {
   "name": "library-backend",
-  "version": "0.1.0",
+  "version": "5.31.2",
   "private": true,
   "description": "A Strapi application",
   "scripts": {
@@ -15,19 +15,23 @@
     "upgrade:dry": "npx @strapi/upgrade latest --dry"
   },
   "dependencies": {
-    "@strapi/plugin-cloud": "5.30.0",
-    "@strapi/plugin-users-permissions": "5.30.0",
-    "@strapi/strapi": "5.30.0",
+    "@strapi/plugin-cloud": "5.31.2",
+    "@strapi/plugin-users-permissions": "5.31.2",
+    "@strapi/strapi": "5.31.2",
     "pg": "8.8.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
     "react-router-dom": "^6.0.0",
-    "styled-components": "^6.0.0"
+    "strapi-geodata": "^0.1.2",
+    "styled-components": "^6.0.0",
+    "uuid": "^13.0.0"
   },
   "devDependencies": {
+    "@types/koa": "^3.0.1",
     "@types/node": "^20",
     "@types/react": "^18",
     "@types/react-dom": "^18",
+    "koa": "^3.1.1",
     "typescript": "^5"
   },
   "engines": {

@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_work_schedule_work_schedules",
+  "info": {
+    "displayName": "Work Schedule",
+    "icon": "link"
+  },
+  "options": {},
+  "attributes": {
+    "open": {
+      "type": "time"
+    },
+    "close": {
+      "type": "time"
+    }
+  },
+  "config": {}
+}

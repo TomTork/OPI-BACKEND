@@ -1,0 +1,1 @@
+export const missingPagination = { error: 'Pagination is missing.' };

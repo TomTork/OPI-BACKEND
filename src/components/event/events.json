@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_event_events",
+  "info": {
+    "displayName": "Events",
+    "icon": "cursor"
+  },
+  "options": {},
+  "attributes": {
+    "preview": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "header": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "date": {
+      "type": "datetime"
+    }
+  },
+  "config": {}
+}

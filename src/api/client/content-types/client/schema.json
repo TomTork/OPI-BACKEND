@@ -1,0 +1,46 @@
+{
+  "kind": "collectionType",
+  "collectionName": "clients",
+  "info": {
+    "singularName": "client",
+    "pluralName": "clients",
+    "displayName": "Client"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "username": {
+      "type": "string"
+    },
+    "mail": {
+      "type": "string"
+    },
+    "phone_number": {
+      "type": "string"
+    },
+    "is_admin": {
+      "type": "boolean",
+      "default": false
+    },
+    "hash_password": {
+      "type": "string"
+    },
+    "token": {
+      "type": "string"
+    },
+    "rent": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::rent.rent",
+      "mappedBy": "client"
+    },
+    "library": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::library.library",
+      "inversedBy": "employees"
+    }
+  }
+}
