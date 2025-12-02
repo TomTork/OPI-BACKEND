@@ -1,4 +1,4 @@
-import {IRent} from "../../../../../types/rent/IRent";
+import type {IRent} from "../../../../../types/rent/IRent";
 import {checkAdminRights} from "../../../../helper/checkAdminRights";
 
 export async function registerRent(rent: IRent, token: string) {
