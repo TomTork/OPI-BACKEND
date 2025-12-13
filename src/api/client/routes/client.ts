@@ -40,5 +40,13 @@ module.exports = {
         auth: false,
       },
     },
+    {
+      method: 'GET',
+      path: '/client/info',
+      handler: 'client.getInfo',
+      config: {
+        auth: false,
+      }
+    }
   ],
 };

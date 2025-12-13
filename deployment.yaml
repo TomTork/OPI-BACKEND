@@ -17,4 +17,4 @@ spec:
         image: back:latest
         imagePullPolicy: Never
         ports:
-        - containerPort: 3000
+        - containerPort: 1337
