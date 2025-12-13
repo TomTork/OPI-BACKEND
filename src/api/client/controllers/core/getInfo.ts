@@ -6,5 +6,5 @@ export async function getInfo(token: string) {
       },
     },
     fields: ['phone_number', 'mail', 'is_admin'],
-  })
+  });
 }
